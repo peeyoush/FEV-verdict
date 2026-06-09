@@ -44,3 +44,5 @@ __pycache__/
 # Next.js
 .next/
 node_modules/
+
+*.pkl
