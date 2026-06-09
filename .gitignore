@@ -1,0 +1,46 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# ML
+*.pt
+*.pth
+*.ckpt
+
+# FEVER data
+wiki-pages/
+wiki-pages.zip
+
+# Next.js
+.next/
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# FEVER dataset
+wiki-pages/
+wiki-pages.zip
+
+# Python
+venv/
+__pycache__/
+
+# Next.js
+.next/
+node_modules/
