@@ -67,4 +67,10 @@ __pycache__/
 **/*.onnx
 **/*model*.bin
 **/*checkpoint*.bin
-**/*weights*.bin
+**/*weights*.bin    
+
+# Keep documentation private, except README screenshots
+!/docs/
+/docs/*
+!/docs/images/
+!/docs/images/**
