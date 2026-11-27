@@ -12,9 +12,10 @@ __pycache__/
 wiki-pages/
 wiki-pages.zip
 
-# Next.js
-.next/
+# Frontend build artifacts
 node_modules/
+fever-verdict-next-backup/
+dist/
 
 # Environment
 .env
@@ -41,8 +42,29 @@ wiki-pages.zip
 venv/
 __pycache__/
 
-# Next.js
-.next/
-node_modules/
-
 *.pkl
+/docs/BM25_INVESTIGATION_REPORT.md
+
+# Local documentation, research outputs, data and runtime resources
+/docs/
+/Compressedfile/fever_project.zip
+/fever-backend/evaluation/
+/fever-backend/wiki-pages/
+/fever-backend/wiki-pages.zip
+/fever-backend/wiki_cache.pkl
+/fever-backend/hcap_best_checkpoint.pt
+/fever-backend/hcap_best_checkpoint.zip
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/node_modules/
+**/dist/
+**/.env
+**/.env.*
+!**/.env.example
+**/*.safetensors
+**/*.onnx
+**/*model*.bin
+**/*checkpoint*.bin
+**/*weights*.bin
